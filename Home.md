@@ -31,12 +31,15 @@ Measure and record the voltage across the resistors in the circuit after checkin
 Using Thevenin's Theorem, calculate the Thevenin Voltage, Norton resistance, and the Thevenin/Norton resistance. Remove resistor 5 from the circuit and measure the voltage across resistor 4 which is the Thevenin voltage. Record this value in Table 7. Use the DMM (in DC current mode) to short circuit resistor 4 by attaching it to its terminals. The Norton current can be measured after the short circuit. Record this value in Table 7. Replace the DCPS leads with one wire connecting R1 to R3 or R4. Change the settings of the DMM to measure the equivalent resistance and record this value in Table 7. 
 
 ## Results
-
+Using the DMM, the resistors for the series circuit were measured and verified. 
 ![image](https://github.com/user-attachments/assets/5ec3be47-24db-4b56-9492-acfb5cb79186)
 
+Using the DMM in parallel, the voltage drop across each resistor was measured.
 ![image](https://github.com/user-attachments/assets/9125e068-a228-42bd-8546-1c1b62e75566)
 
+Using the DMM in series, the current in each resistor was measured. The current is the same across each resistor. 
 ![image](https://github.com/user-attachments/assets/7af2b68b-992f-4d34-85f3-6c2eff832f24)
+
 
 ![image](https://github.com/user-attachments/assets/7abca8bc-93aa-462e-9291-c82c344e89d7)
 
