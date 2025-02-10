@@ -40,11 +40,13 @@ Using the DMM in parallel, the voltage drop across each resistor was measured.
 Using the DMM in series, the current in each resistor was measured. The current is the same across each resistor. 
 ![image](https://github.com/user-attachments/assets/7af2b68b-992f-4d34-85f3-6c2eff832f24)
 
-
+Using the DMM, resistor values were measured and verified for the parallel circuit.  
 ![image](https://github.com/user-attachments/assets/7abca8bc-93aa-462e-9291-c82c344e89d7)
 
+Using the DMM in series, the current was measured across the resistors in the parallel circuit. 
 ![image](https://github.com/user-attachments/assets/3fb6bd9b-5fdb-43d8-9717-94b70c740c61)
 
+Using the DMM in parallel, the voltage across the resistors in the circuit were measured. The voltages were calculated to verify these values using Ohm's Law, V=IR. 
 ![image](https://github.com/user-attachments/assets/7ed086e8-1439-4194-881e-ce00ec92bdf4)
 
 
