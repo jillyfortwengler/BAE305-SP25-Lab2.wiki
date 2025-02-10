@@ -1,0 +1,41 @@
+Welcome to the BAE305-SP25-Lab2 wiki!
+# Lab 2 - For Good Measure
+
+Jillian Fortwengler and Lauren Kargas
+
+2/10/2025
+## Introduction
+In this lab, we analyzed three basic circuit laws: Kirchhoff's voltage law (KVL), Kirchhoff's current law (KCL), and Ohm's Law. These laws were evaluated further using Thevenin's and Norton's superposition theorems. The voltage and currents were measured on a simple soldered series circuit and a parallel circuit. The measured values, using the Digital Multimeter, were compared to the calculated KCL and KVL values. The main purpose of this lab was to confirm the validity of these laws. 
+## Methods
+### Components and Instruments required:
+*  A Digital Multimeter
+*  A DC Power supply
+*  Safety glasses
+*  A Soldering station
+*  A small piece of solder
+*  Solder protoboard
+*  Resistors: 1kΩ, 2.2 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ
+### Part 1 - Series circuit
+Ensuring all resistors read correct values (measured and verified shown in Table 1), solder a series circuit on the solder protoboard following the Figure 1 schematic. Once the circuit is soldered correctly, set the DC power supply to 10VDC and connect the power source to the circuit. Measure the voltage drop across each resistor using the DMM (recorded in Table 2). Measure and record the current in the circuit after changing the settings on the DMM (shown in Table 3). 
+
+![image](https://github.com/user-attachments/assets/e13350ab-2ad9-4727-8e57-4f859c7f3660)
+### Part 2 - Parallel circuit
+Verify resistor values using the DMM before building this circuit (Table 4). The parallel circuit will be made on the breadboard (no soldering) following Figure 2 schematic. Verify DCPS is between 11.9V and 12.1V. Measure and record the current through the resistors by placing the DMM in series within the circuit (Table 5). 
+
+![image](https://github.com/user-attachments/assets/8d19d7fa-7e44-4cb1-a818-3e6732524b66)
+
+### KVL
+Measure and record the voltage across the resistors in the circuit after checking the DMM settings (Table 6). After measuring, calculate the voltage using Kirchhoff's Voltage Law and record these values in the same table for comparison. 
+
+### Thevenin and Norton
+Using Thevenin's Theorem, calculate the Thevenin Voltage, Norton resistance, and the Thevenin/Norton resistance. Remove resistor 5 from the circuit and measure the voltage across resistor 4 which is the Thevenin voltage. 
+
+## Results
+## Discussion
+**Discussion Question 2:** Compare the measured values and the calculated values. Are these in agreement with Kirchhoff’s Voltage Law?
+
+**Discussion Question 3:** Calculate the power delivered by the power supply and the power dissipated by every resistor. Is the power delivered by the power supply equal to the total power dissipated?
+
+**Discussion Question 4:** Using circuit analysis, calculate RTH, IN, and VTH, and compare them with the measured values. Are the calculated values in agreement with the measured values?
+
+## Conclusion
