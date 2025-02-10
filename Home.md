@@ -50,7 +50,7 @@ Using the DMM in parallel, the voltage across the resistors in the circuit were 
 ![image](https://github.com/user-attachments/assets/7ed086e8-1439-4194-881e-ce00ec92bdf4)
 
 **INSERT MEASURED AND CALULATED THEVENIN VOLTAGE AND NORTON CURRENT TABLE **
-
+**RMS VALUE**
 
 ## Discussion
 **Discussion Question 2:** Compare the measured values and the calculated values. Are these in agreement with Kirchhoff’s Voltage Law?
