@@ -49,7 +49,7 @@ Using the DMM in series, the current was measured across the resistors in the pa
 Using the DMM in parallel, the voltage across the resistors in the circuit were measured. The voltages were calculated to verify these values using Ohm's Law, V=IR. 
 ![image](https://github.com/user-attachments/assets/7ed086e8-1439-4194-881e-ce00ec92bdf4)
 
-
+**INSERT MEASURED AND CALULATED THEVENIN VOLTAGE AND NORTON CURRENT TABLE **
 
 
 ## Discussion
