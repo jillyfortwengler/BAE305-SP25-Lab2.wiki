@@ -28,7 +28,7 @@ Verify resistor values using the DMM before building this circuit (Table 4). The
 Measure and record the voltage across the resistors in the circuit after checking the DMM settings (Table 6). After measuring, calculate the voltage using Kirchhoff's Voltage Law and record these values in the same table for comparison. 
 
 ### Thevenin and Norton
-Using Thevenin's Theorem, calculate the Thevenin Voltage, Norton resistance, and the Thevenin/Norton resistance. Remove resistor 5 from the circuit and measure the voltage across resistor 4 which is the Thevenin voltage. 
+Using Thevenin's Theorem, calculate the Thevenin Voltage, Norton resistance, and the Thevenin/Norton resistance. Remove resistor 5 from the circuit and measure the voltage across resistor 4 which is the Thevenin voltage. Record this value in Table 7. Use the DMM (in DC current mode) to short circuit resistor 4 by attaching it to its terminals. The Norton current can be measured after the short circuit. Record this value in Table 7. Replace the DCPS leads with one wire connecting R1 to R3 or R4. Change the settings of the DMM to measure the equivalent resistance and record this value in Table 7. 
 
 ## Results
 ## Discussion
