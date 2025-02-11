@@ -53,10 +53,18 @@ Using the DMM in parallel, the voltage across the resistors in the circuit were 
 **RMS VALUE**
 
 ## Discussion
+**Discussion Question 1:** Are the measured currents in agreement with Kirchoff's Current law? 
+Yes, the measured currents are in agreement with Kirchoff's Current law, which states that all supplementary currents must sum up to I1. We verified this by setting I1 (1.82mA) equal to the three supplementary voltages summed together (0.18mA + 0.016 mA + 1.6mA). When added, the difference was 0.024. The nonzero value can be chalked up to machine or operator error, but the measurements follow Kirchoff's Current Law. 
+
 **Discussion Question 2:** Compare the measured values and the calculated values. Are these in agreement with Kirchhoff’s Voltage Law?
+Not only are the values in similar ranges of one another, the values are also in agreement with Kirchoff's Voltage law. The small difference in voltage after the values are summed can be chalked up to operator or machinery error. 
 
 **Discussion Question 3:** Calculate the power delivered by the power supply and the power dissipated by every resistor. Is the power delivered by the power supply equal to the total power dissipated?
+![IMG_934C9D26F907-1](https://github.com/user-attachments/assets/1caa226b-970d-4f42-8958-682f25dab7e2)
+The total power is the sum of the power dissipated by each resistor - according to the calculations above, there is a negligible difference between the two that can be attributed to operator or tool error. 
+
 
 **Discussion Question 4:** Using circuit analysis, calculate RTH, IN, and VTH, and compare them with the measured values. Are the calculated values in agreement with the measured values?
+
 
 ## Conclusion
