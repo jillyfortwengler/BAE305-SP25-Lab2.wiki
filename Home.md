@@ -24,6 +24,8 @@ Verify resistor values using the DMM before building this circuit (Table 4). The
 
 ![image](https://github.com/user-attachments/assets/8d19d7fa-7e44-4cb1-a818-3e6732524b66)
 
+![image](https://github.com/user-attachments/assets/99c4e51a-4109-4818-9110-b77141fc2cf7)
+
 ### KVL
 Measure and record the voltage across the resistors in the circuit after checking the DMM settings (Table 6). After measuring, calculate the voltage using Ohm's Law (V=IR) and record these values in the same table for comparison. 
 
@@ -71,4 +73,4 @@ The total power is the sum of the power dissipated by each resistor - according 
 The measured and calculated values are listed in Table 7. The calculated values are in agreement with the measured values except the Thevenin Voltage. This is due to user error when measuring in lab. We were running out of time in the lab and did not acheive the correct reading. Other measurement errors could come from component tolerances of the resistors and simplifications of previous calculations. 
 
 ## Conclusion
-This lab proved the validity of Kirchhoff's Voltage Law, Kirchhoff's Current Law, and Ohm's Law. Through multiple rounds of testing and calculations, the measured voltages and currents aligned with the calculated values derived from the laws. This lab taught us how to correctly measure current and voltage drop while comparing it to circuit laws that have been used for years. 
+This lab proved the validity of Kirchhoff's Voltage Law, Kirchhoff's Current Law, and Ohm's Law. Through multiple rounds of testing and calculations, the measured voltages and currents aligned with the calculated values derived from the laws. This lab taught us how to correctly measure current and voltage in a circuit while reinstating the knowledge of building parallel and series circuits from a previous course. We did run into issues in this lab, we did not measure the Thevenin Voltage correctly as you can see in Table 7 when comparing the measured and calculated values. We initially measured some voltages in AC and the values were not correct. We fixed this mistake because we used a DCPS and needed to measure the direct current and voltages through the system. 
