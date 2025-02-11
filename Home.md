@@ -35,6 +35,7 @@ Using the DMM, the resistors for the series circuit were measured and verified.
 ![image](https://github.com/user-attachments/assets/5ec3be47-24db-4b56-9492-acfb5cb79186)
 
 Using the DMM in parallel, the voltage drop across each resistor was measured.
+
 ![image](https://github.com/user-attachments/assets/9125e068-a228-42bd-8546-1c1b62e75566)
 
 Using the DMM in series, the current in each resistor was measured. The current is the same across each resistor. 
@@ -43,14 +44,16 @@ Using the DMM in series, the current in each resistor was measured. The current 
 Using the DMM, resistor values were measured and verified for the parallel circuit.  
 ![image](https://github.com/user-attachments/assets/7abca8bc-93aa-462e-9291-c82c344e89d7)
 
-Using the DMM in series, the current was measured across the resistors in the parallel circuit. 
+Using the DMM in series, the current was measured across the resistors in the parallel circuit.
+
 ![image](https://github.com/user-attachments/assets/3fb6bd9b-5fdb-43d8-9717-94b70c740c61)
 
 Using the DMM in parallel, the voltage across the resistors in the circuit were measured. The voltages were calculated to verify these values using Ohm's Law, V=IR. 
+
 ![image](https://github.com/user-attachments/assets/7ed086e8-1439-4194-881e-ce00ec92bdf4)
 
-**INSERT MEASURED AND CALULATED THEVENIN VOLTAGE AND NORTON CURRENT TABLE **
-**RMS VALUE**
+Measure and calculate the Thevenin Voltage, Thevenin Current, and Norton Voltage. 
+![image](https://github.com/user-attachments/assets/6aeb3452-31df-4fbb-a3c7-3fca68e881ca)
 
 ## Discussion
 **Discussion Question 1:** Are the measured currents in agreement with Kirchoff's Current law? 
@@ -65,6 +68,7 @@ The total power is the sum of the power dissipated by each resistor - according 
 
 
 **Discussion Question 4:** Using circuit analysis, calculate RTH, IN, and VTH, and compare them with the measured values. Are the calculated values in agreement with the measured values?
-
+The measured and calculated values are listed in Table 7. The calculated values are in agreement with the measured values except the Thevenin Voltage. This is due to user error when measuring in lab. We were running out of time in the lab and did not acheive the correct reading. Other measurement errors could come from component tolerances of the resistors and simplifications of previous calculations. 
 
 ## Conclusion
+This lab proved the validity of Kirchhoff's Voltage Law, Kirchhoff's Current Law, and Ohm's Law. Through multiple rounds of testing and calculations, the measured voltages and currents aligned with the calculated values derived from the laws. This lab taught us how to correctly measure current and voltage drop while comparing it to circuit laws that have been used for years. 
